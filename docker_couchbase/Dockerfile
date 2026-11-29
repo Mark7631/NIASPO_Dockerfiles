@@ -1,8 +1,8 @@
 FROM couchbase:community
 
-COPY entrypoint.sh /entrypoint.sh
-RUN chmod +x /entrypoint.sh
+COPY init-couchbase.sh /init-couchbase.sh
+RUN chmod +x /init-couchbase.sh
 
 EXPOSE 8091
 
-ENTRYPOINT ["/entrypoint.sh"]
+ENTRYPOINT ["/init-couchbase.sh"]
